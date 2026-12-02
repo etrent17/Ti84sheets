@@ -5,7 +5,7 @@ A lightweight Z80 assembly spreadsheet engine for the TI-84 Plus C Silver Editio
 * **Grid Size:** 6 columns (`A`–`F`) × 20 rows (`1`–`20`)
 * **Storage:** Automatically saves to a 3,840-byte RAM AppVar named `SHEETDAT` *(keep `SHEETDAT` unarchived in RAM)*
 * **Recalculation:** 2-pass formula evaluator supporting forward cell references
-* **Requires:** TI Connect CE, [spasm-ng](https://github.com/alberthdev/spasm-ng)
+* **Requires:** TI Connect CE, [spasm-ng](https://github.com/alberthdev/spasm-ng), `ti84pcse.inc`
 
 ## Keybindings
 
